@@ -6,7 +6,7 @@
 
 **Nano-Graphene** is a research-focused project combining **deep reinforcement learning (DRL)** and **convolutional neural networks (CNNs)** to **design optimized graphene nanopores for water desalination**. The project aims to automate nanopore structure generation to maximize **water flux** while minimizing **ion rejection**, which is critical for effective desalination.
 
-This repository integrates content from the original project README, including pre-existing **usage instructions, dataset descriptions, and model files**.
+
 
 **Key Contributions:**
 
